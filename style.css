@@ -144,3 +144,18 @@ h1 { color: darkgreen; }
 .site-footer p {
   margin: 0;
 }
+.products-grid {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .product-card {
+    width: 100%;
+    max-width: 340px;
+  }
+}
