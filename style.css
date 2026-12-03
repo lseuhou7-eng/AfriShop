@@ -116,3 +116,31 @@ h1 { color: darkgreen; }
   color: #1e4d34;
   font-size: 1.05rem;
 }
+.contact-section {
+  background-color: #faf8f4;
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 1px solid #e5e0d5;
+}
+
+.contact-section h2 {
+  margin: 0 0 12px;
+  color: #1e4d34;
+}
+
+.contact-section p {
+  margin: 6px 0;
+  color: #444444;
+}
+
+.site-footer {
+  background-color: #1e4d34;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px 20px;
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
