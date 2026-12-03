@@ -7,7 +7,45 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Bienvenue sur AfriShop</h1>
-<p>Découvrez nos produits africains.</p>
+    <header class="site-header">
+  <a href="#accueil" class="logo">AfriShop</a>
+  <nav class="nav-menu">
+    <a href="#accueil">Accueil</a>
+    <a href="#produits">Produits</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <section id="accueil" class="hero">
+    <h1>Découvrez le savoir-faire africain</h1>
+    <p>Des produits authentiques, locaux et de qualité.</p>
+    <a href="#produits" class="btn-primary">Découvrir nos produits</a>
+  </section>
+  <section id="produits" class="products-section">
+    <h2>Nos produits</h2>
+    <div class="products-grid">
+      <article class="product-card">
+        <img src="images/chemise.jpg" alt="Chemise africaine">
+        <h3>Chemise africaine</h3>
+        <p>Chemise confectionnée en tissu wax coloré et léger.</p>
+        <span class="price">15 000 FCFA</span>
+      </article>
+
+      <article class="product-card">
+        <img src="images/panier.jpg" alt="Panier artisanal">
+        <h3>Panier artisanal</h3>
+        <p>Panier tressé à la main par des artisans locaux.</p>
+        <span class="price">8 000 FCFA</span>
+      </article>
+
+      <article class="product-card">
+        <img src="images/cafe.jpg" alt="Café local">
+        <h3>Café local</h3>
+        <p>Café torréfié aux arômes riches et corsés.</p>
+        <span class="price">5 000 FCFA</span>
+      </article>
+    </div>
+  </section>
+</main>
 </body>
 </html>
